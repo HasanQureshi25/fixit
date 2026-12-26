@@ -145,7 +145,3 @@ python src/app.py
 
 - **Dataset:** Uses *"Python Questions from Stack Overflow"* (`stackoverflow/pythonquestions` on Kaggle), licensed under **CC BY-SA** — credit goes to Stack Overflow contributors. Older posts may reference Python 2 or outdated libraries.
 - **Limits:** Small local models can be wrong or suggest partial snippets. Always read a suggested fix before running it.
-
-## License
-
-Code in this repository is licensed under the [MIT License](LICENSE).
