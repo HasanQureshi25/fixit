@@ -1,0 +1,7 @@
+unsloth
+pandas
+beautifulsoup4
+kaggle
+gradio
+datasets
+trl
