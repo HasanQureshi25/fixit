@@ -145,3 +145,7 @@ python src/app.py
 
 - **Dataset:** Uses *"Python Questions from Stack Overflow"* (`stackoverflow/pythonquestions` on Kaggle), licensed under **CC BY-SA** — credit goes to Stack Overflow contributors. Older posts may reference Python 2 or outdated libraries.
 - **Limits:** Small local models can be wrong or suggest partial snippets. Always read a suggested fix before running it.
+
+## How It Was Built
+
+Built as a hands-on learning project to understand local LLM fine-tuning, evaluation, quantization, and deployment — with AI assistance used along the way for scripting, debugging, and documentation.
